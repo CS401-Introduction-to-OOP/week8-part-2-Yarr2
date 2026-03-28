@@ -16,7 +16,6 @@ class Program
         }
         
         manager.CloseAll();
-        // TODO:
         // 1. Add resources to manager
         // 2. Open all resources
         // 3. Demonstrate using with one disposable resource
