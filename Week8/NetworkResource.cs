@@ -28,6 +28,6 @@ public class NetworkResource : Resource, IDisposable
     public void Dispose()
     {
         Close();
-        Console.WriteLine($"Network - {Name} was closed without any errors");
+        Console.WriteLine($"Diagnostic message : Network - {Name} was closed without any errors");
     }
 }

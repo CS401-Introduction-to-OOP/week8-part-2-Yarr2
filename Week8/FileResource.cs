@@ -28,6 +28,6 @@ public class FileResource : Resource, IDisposable
     public void Dispose()
     {
         Close();
-        Console.WriteLine($"File - {Name} was closed without any errors");
+        Console.WriteLine($"Diagnostic message : File - {Name} was closed without any errors");
     }
 }
