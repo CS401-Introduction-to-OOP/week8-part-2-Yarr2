@@ -7,11 +7,23 @@ public class NetworkResource : Resource, IDisposable
     }
     public override void Open()
     {
-        Console.WriteLine($"Network - {Name} was opened");
+        if (IsOpen) Console.WriteLine($"Network - {Name} is already opened");
+        else
+        {
+            Console.WriteLine($"Network - {Name} was opened");
+            IsOpen = true;
+        }
     }
     public override void Close()
     {
-        Console.WriteLine($"Network - {Name} was closed");
+        if (IsOpen)
+        {
+            Console.WriteLine($"Network - {Name} was closed");
+            IsOpen = false;
+            return;
+        }
+        Console.WriteLine($"Network - {Name} is not opened");
+        
     }
     public void Dispose()
     {
