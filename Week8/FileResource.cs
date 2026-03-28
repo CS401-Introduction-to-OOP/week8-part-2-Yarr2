@@ -7,17 +7,15 @@ public class FileResource : Resource, IDisposable
     }
     public override void Open()
     {
-// TODO: implement
-        throw new NotImplementedException();
+        Console.WriteLine($"File - {Name} was opened");
     }
     public override void Close()
     {
-// TODO: implement
-        throw new NotImplementedException();
+        Console.WriteLine($"File - {Name} was closed");
     }
     public void Dispose()
     {
-// TODO: call Close() and print diagnostic message
-        throw new NotImplementedException();
+        Close();
+        Console.WriteLine($"File - {Name} was closed without any errors");
     }
 }
