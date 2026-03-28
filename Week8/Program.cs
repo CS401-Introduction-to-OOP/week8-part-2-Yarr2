@@ -18,7 +18,8 @@ class Program
         GC.Collect();
         Console.WriteLine("GC.Collect() was called.");
         Console.WriteLine($"Total size  after GC: {container.GetTotalSize()} bytes");
-        // As Main method is working while we use GC.Collect() nothing is cleared from a memory becouse it is needed
+        Console.WriteLine(
+            "As Main method is working while we use GC.Collect() nothing is cleared from a memory becouse it is needed");
     }
     
 }
