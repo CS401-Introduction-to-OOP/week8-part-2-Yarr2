@@ -6,7 +6,6 @@ public struct Point
     public int Y { get; set; }
     public void Print()
     {
-// TODO: print coordinates
-        throw new NotImplementedException();
+        Console.WriteLine($"Point - ({X},{Y})");
     }
 }
