@@ -6,7 +6,6 @@ public class PointRef
     public int Y { get; set; }
     public void Print()
     {
-// TODO: print coordinates
-        throw new NotImplementedException();
+        Console.WriteLine($"PointRef - ({X},{Y})");
     }
 }
