@@ -7,17 +7,15 @@ public class NetworkResource : Resource, IDisposable
     }
     public override void Open()
     {
-// TODO: implement
-        throw new NotImplementedException();
+        Console.WriteLine($"Network - {Name} was opened");
     }
     public override void Close()
     {
-// TODO: implement
-        throw new NotImplementedException();
+        Console.WriteLine($"Network - {Name} was closed");
     }
     public void Dispose()
     {
-// TODO: call Close() and print diagnostic message
-        throw new NotImplementedException();
+        Close();
+        Console.WriteLine($"Network - {Name} was closed without any errors");
     }
 }
