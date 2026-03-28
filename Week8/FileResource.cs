@@ -7,11 +7,23 @@ public class FileResource : Resource, IDisposable
     }
     public override void Open()
     {
-        Console.WriteLine($"File - {Name} was opened");
+        if (IsOpen) Console.WriteLine($"File - {Name} is already opened");
+        else
+        {
+            Console.WriteLine($"File - {Name} was opened");
+            IsOpen = true;
+        }
     }
     public override void Close()
     {
-        Console.WriteLine($"File - {Name} was closed");
+        if (IsOpen)
+        {
+            Console.WriteLine($"File - {Name} was closed");
+            IsOpen = false;
+            return;
+        }
+        Console.WriteLine($"File - {Name} is not opened");
+        
     }
     public void Dispose()
     {
